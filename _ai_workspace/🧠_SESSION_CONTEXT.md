@@ -34,15 +34,25 @@
 
 ### Метаданные
 ```yaml
-session_date: "2026-11-07"
-focus: "Блок институтов завершён + справочник цепочек создан (0.1.12 🚀). 52 идеи"
-last_commit: "378b055"
+session_date: "2026-11-27"
+focus: "Unity MCP bridge подключён и проверен (HTTP :8080). Прототип читается через MCP. 69 идей"
+last_commit: "da626ec"
 phase: "Фаза 0 + Фаза 1 (параллельно)"
 ```
 
 ### Текущая задача
 ```yaml
-status: "✅ СЕССИЯ ЗАВЕРШЕНА 17.11. Сделано: починка данных (EraID 1-5, эпоха 5, руины, шедевр, летопись, гроссбух, призраки, налоги) + docs/tech/05 (тех. память) + правило 13. 69 идей. Следующая: брифинг → петиции P0 / цели / демография / цепочки / прототип"
+status: "✅ СЕССИЯ ЗАВЕРШЕНА 27.11. Сделано: Unity MCP bridge подключён (com.coplaydev.unity-mcp в manifest), связь доказана (read_console + сцена SampleScene, Unity 6000.6.8f1), структура прототипа прочитана через MCP. Autopilot отложен (нет в пакете 10.3.0). Следующая: брифинг → петиции P0 / цели / демография / цепочки / прототип"
+```
+
+### 🔌 СРЕДА: Unity MCP
+```yaml
+transport: "http"
+url: "http://127.0.0.1:8080/mcp"
+config: "%APPDATA%/devin/mcp_config.json → mcpServers.unity"
+nuance: "Порт 8080 живёт, пока открыт Unity (Unity сам поднимает mcp-for-unity --transport http с instance-token). При перезапуске редактора сервер поднимется заново; если Unity сменит порт — править url в конфиге. Окно: Window → MCP for Unity (статус Session Active)"
+unity_version: "6000.6.8f1"
+instance: "Evolis@89bf2755e4fc43b7"
 ```
 
 ### Сделано в этой сессии:
